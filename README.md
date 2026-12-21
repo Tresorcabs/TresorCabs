@@ -129,15 +129,15 @@ const Cabs = {
 ![Snake animation](https://github.com/TresorCabs/TresorCabs/blob/output/github-contribution-grid-snake-dark.svg?palette=github-dark)
 
 ### 💡 Citation du Jour
-> "Programming is not about typing, it's about thinking. – Rich Hickey"
+> "Le code est comme l'humour. Quand tu dois l'expliquer, c'est mauvais. – Cory House"
 
 ### 🎲 Fait Aléatoire
 - 🍕 Nombre de pizzas consommées pendant le coding : ∞
 - ☕ Café bu aujourd'hui : `2 tasses`
-- 🎵 Actuellement en train d'écouter : Rock
+- 🎵 Actuellement en train d'écouter : Jazz
 
 ### 🔥 Fun Fact du Jour
-Le terme 'debugging' vient de Grace Hopper qui a trouvé un papillon de nuit dans un ordinateur en 1947 🦋
+Il y a plus de 700 langages de programmation dans le monde ! 🌍
 
 </div>
 
@@ -153,7 +153,7 @@ Le terme 'debugging' vient de Grace Hopper qui a trouvé un papillon de nuit dan
 
 **📧 tresorbio16@gmail.com**
 
-*N'hésitez pas à me contacter pour des collaborations ou juste pour discuter tech ! 🔬*
+*N'hésitez pas à me contacter pour des collaborations ou juste pour discuter tech ! 🛠️*
 
 </div>
 
@@ -169,9 +169,9 @@ Le terme 'debugging' vient de Grace Hopper qui a trouvé un papillon de nuit dan
 
 ---
 
-> 🤖 **Dernière mise à jour automatique :** 20/12/2026 à 14:10  
+> 🤖 **Dernière mise à jour automatique :** 21/12/2026 à 17:46  
 > 🔄 **Prochaine mise à jour :** Demain à 7h UTC  
-> 💻 **Jour de l'année :** `Jour 354/365`
+> 💻 **Jour de l'année :** `Jour 355/365`
 
 </div>
 
@@ -187,5 +187,5 @@ Fun facts about this README:
 - 📈 Comprehensive GitHub stats
 - 🎲 Random content that changes daily
 
-Generated on: 20/12/2026 at 14:10
+Generated on: 21/12/2026 at 17:46
 -->
